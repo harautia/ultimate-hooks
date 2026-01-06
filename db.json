@@ -1,0 +1,70 @@
+{
+  "notes": [
+    {
+      "id": 1,
+      "content": "custom-hooks are awesome!"
+    },
+    {
+      "id": 2,
+      "content": "best feature ever <3"
+    },
+    {
+      "(resource) ": "> {\n    console.log(\"Create executed\");\n    console.log(resource);\n    console.log(baseUrl);\n  }",
+      "id": 3
+    },
+    {
+      "id": 4
+    },
+    {
+      "id": 5
+    },
+    {
+      "content": "New Note",
+      "id": 6
+    },
+    {
+      "content": "New Note",
+      "id": 7
+    },
+    {
+      "content": "New Note",
+      "id": 8
+    },
+    {
+      "content": "Yet again New Note",
+      "id": 9
+    }
+  ],
+  "persons": [
+    {
+      "id": 1,
+      "name": "mluukkai",
+      "number": "040-5483923"
+    },
+    {
+      "id": 2,
+      "name": "hellas",
+      "number": "012-123123"
+    },
+    {
+      "(resource) ": "> {\n    console.log(\"Create executed\");\n    console.log(resource);\n    console.log(baseUrl);\n  }",
+      "id": 3
+    },
+    {
+      "id": 4
+    },
+    {
+      "id": 5
+    },
+    {
+      "name": "Mikko",
+      "number": "235346",
+      "id": 6
+    },
+    {
+      "name": "Heikki ",
+      "number": "56634",
+      "id": 7
+    }
+  ]
+}
